@@ -7,7 +7,7 @@ build:
   list: always
 ---
 
-### Macroeconomics 1
+### Macroeconomics 1 ([Labs](https://niccolozaccaria.com/macro1-labs/))
 <p class="muted">TA, Research Master in Economics (PhD level), 2024–present</p>
 
 ### Macroeconomics 2
