@@ -9,9 +9,9 @@ build:
 
 #### Publications
 
-### [Labor Market Signals: The Role of Large Language Models](https://pure.uvt.nl/ws/portalfiles/portal/113672706/2025-003.pdf)
+### [Labor Market Signals: The Role of Large Language Models](https://doi.org/10.1086/744669)
 <p class="muted">with <a href="https://www.tilburguniversity.edu/staff/k-abbasnejad">Kian Abbas Nejad</a>, <a href="https://giuseppemusillo.github.io/">Giuseppe Musillo</a> and <a href="https://sites.google.com/view/tillwicker">Till Wicker</a><br>
-<em>Accepted at the Journal of Labor Economics</em>, 2026</p>
+<em>Forthcoming at the Journal of Labor Economics</em></p>
 
 <p class="muted coverage">Media coverage:
 <a href="https://www.nrc.nl/nieuws/2026/09/25/ai-heeft-de-sollicitatiebrief-vermoord-maar-wie-rouwt-daar-eigenlijk-om-a4936884">NRC</a>,
@@ -41,6 +41,12 @@ build:
 
 ### Markups and Price Discovery
 <p class="muted">with <a href="https://www.elenacasanovas.com/">Elena Casanovas</a></p>
+
+### AI at the Gate: Platform Answers and the Supply of News
+<p class="muted">with <a href="https://giuseppemusillo.github.io/">Giuseppe Musillo</a> and <a href="https://sites.google.com/view/tillwicker">Till Wicker</a></p>
+
+### Economics of Prompting AI: An Application to Financial Portfolio Management
+<p class="muted">with <a href="https://sites.google.com/view/buggenum/home">Hugo van Buggenum</a> and <a href="https://sites.google.com/site/burakruras/home">Burak R. Uras</a></p>
 
 ### Bootstrap Methods for Impulse Responses Obtained by Local Projections
 <p class="muted">with <a href="https://sites.google.com/site/otiliaboldea/home">Otilia Boldea</a>, Adriana Cornea-Madeira and Alastair Hall</p>
