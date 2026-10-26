@@ -39,6 +39,7 @@ jobs:
           mkdir -p static/files
           curl -fsSL "$SRC/Zaccaria_CV.pdf"     -o static/files/cv.pdf
           curl -fsSL "$SRC/Zaccaria_JMP.pdf"    -o static/files/jmp.pdf
+          curl -fsSL "$SRC/Zaccaria_CorrectiveBiases.pdf" -o static/files/corrective_biases.pdf
           ls -lh static/files
 
       - uses: actions/configure-pages@v5
