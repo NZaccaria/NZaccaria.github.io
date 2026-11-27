@@ -43,7 +43,7 @@ build:
 <p class="muted">with <a href="https://www.elenacasanovas.com/">Elena Casanovas</a></p>
 
 ### AI at the Gate: Platform Answers and the Supply of News
-<p class="muted">with <a href="https://giuseppemusillo.github.io/">Giuseppe Musillo</a> and <a href="https://sites.google.com/view/tillwicker">Till Wicker</a></p>
+<p class="muted">with <a href="https://www.tilburguniversity.edu/staff/k-abbasnejad">Kian Abbas Nejad</a>, <a href="https://giuseppemusillo.github.io/">Giuseppe Musillo</a> and <a href="https://sites.google.com/view/tillwicker">Till Wicker</a></p>
 
 ### Economics of Prompting AI: An Application to Financial Portfolio Management
 <p class="muted">with <a href="https://sites.google.com/view/buggenum/home">Hugo van Buggenum</a> and <a href="https://sites.google.com/site/burakruras/home">Burak R. Uras</a></p>
